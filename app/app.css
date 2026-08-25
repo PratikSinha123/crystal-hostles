@@ -1,15 +1,32 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  
+  /* Warm palette extracted from Crystal Hostels brochure photos */
+  --color-primary: #5c4a3a;        /* Rich warm brown — wardrobes, furniture */
+  --color-primary-light: #7a6455;  /* Lighter taupe brown — accents */
+  --color-primary-dark: #3d2e22;   /* Deep espresso — for contrast */
+  --color-accent: #c9a84c;         /* Warm gold — ambient lighting throughout */
+  --color-accent-dark: #b8922e;    /* Deeper gold */
+  --color-accent-light: #e2cc8a;   /* Soft gold highlight */
+  --color-cream: #faf6f0;          /* Warm cream — wall tones */
+  --color-cream-dark: #f0e8da;     /* Slightly darker cream */
+  --color-bg-light: #faf8f4;       /* Off-white warm background */
+  --color-warm-white: #fdfcf9;     /* Near white with warmth */
+  --color-beige: #e8d5b7;          /* Beige — wallpaper tones */
+  --color-taupe: #8b7355;          /* Mid-brown taupe */
 }
 
-html,
-body {
-  @apply bg-white dark:bg-gray-950;
+html, body {
+  @apply bg-bg-light text-primary scroll-smooth;
+}
 
-  @media (prefers-color-scheme: dark) {
-    color-scheme: dark;
-  }
+body {
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: var(--font-serif);
 }
