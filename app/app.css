@@ -19,8 +19,12 @@
   --color-taupe: #8b7355;          /* Mid-brown taupe */
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 html, body {
-  @apply bg-bg-light text-primary scroll-smooth;
+  @apply bg-bg-light text-primary;
 }
 
 body {
