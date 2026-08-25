@@ -62,7 +62,6 @@ export const properties: Property[] = [
     name: "Crystal Grand",
     slug: "crystal-grand",
     type: "Girls Hostel",
-    tag: "Flagship Luxury",
     shortDescription: "Our flagship property featuring elegant architecture with golden ambient lighting and private balconies.",
     description: "Our flagship property featuring elegant architecture with golden ambient lighting, multi-story building with private balconies on every floor. Designer interiors with premium wallpaper, executive furniture, marble-finished bathrooms, and a dedicated executive lounge.",
     roomTypes: [
@@ -94,7 +93,6 @@ export const properties: Property[] = [
     name: "Crystal Elemento",
     slug: "crystal-elemento",
     type: "Girls Hostel",
-    tag: "Brand New Edition",
     shortDescription: "Next-gen luxury hostel featuring a Private Dolby Atmos Cinema Theatre, 24/7 snack station, and modern aesthetics.",
     description: "The newest crown jewel of Crystal Hostels located just 100 meters from UPES campus. Featuring state-of-the-art infrastructure, a private Dolby Atmos entertainment theatre, smart digital study zones, 24/7 vending machine lounge, and premium furnished suites.",
     roomTypes: [
@@ -124,7 +122,6 @@ export const properties: Property[] = [
     name: "Crystal King",
     slug: "crystal-king",
     type: "Boys Hostel",
-    tag: "Mountain Views",
     shortDescription: "Modern boys' hostel with contemporary interiors and stunning mountain views.",
     description: "Modern boys' hostel with contemporary grey and wood interiors. Stunning mountain views from every room with floor-to-ceiling windows. Sleek design with cove lighting and premium furnishings.",
     roomTypes: [
@@ -155,7 +152,6 @@ export const properties: Property[] = [
     name: "Crystal Queen",
     slug: "crystal-queen",
     type: "Girls Hostel",
-    tag: "Girls Exclusive",
     shortDescription: "Exclusively for girls, featuring breathtaking panoramic mountain views and airy rooms.",
     description: "Exclusively for girls, featuring a modern building with blue-railed balconies and breathtaking panoramic mountain views. Bright, airy rooms with large windows overlooking lush green valleys, protected with top-tier multi-level security.",
     roomTypes: [
@@ -185,7 +181,6 @@ export const properties: Property[] = [
     name: "Crystal Castle",
     slug: "crystal-castle",
     type: "Boys Hostel",
-    tag: "100m from UPES",
     shortDescription: "Spacious boys' hostel with warm wood accents and stunning hill views.",
     description: "Spacious boys' hostel with warm wood accents and modern furnishings. Large windows bring in natural light and stunning hill views. Rooms feature elegant bedding, study areas, and full-length mirrors.",
     roomTypes: [

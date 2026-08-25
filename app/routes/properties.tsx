@@ -45,9 +45,6 @@ export default function Properties() {
                 />
                 
                 {/* Badges */}
-                <div className="absolute top-6 left-6 bg-primary-dark/90 backdrop-blur-md text-accent-light px-4 py-1.5 rounded-full text-xs font-bold shadow-lg uppercase tracking-wider">
-                  {property.tag || "Premium Residence"}
-                </div>
                 <div className="absolute top-6 right-6 bg-white/95 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-bold text-primary shadow-lg uppercase tracking-wider">
                   {property.type}
                 </div>

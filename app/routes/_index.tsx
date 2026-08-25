@@ -501,13 +501,8 @@ export default function Home() {
                     (e.target as HTMLImageElement).style.display = 'none';
                   }}
                 />
-                {/* Badges Bar (Non-overlapping) */}
-                <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2 pointer-events-none">
-                  {property.tag ? (
-                    <span className="bg-primary-dark/90 text-accent-light px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-bold shadow uppercase tracking-wider">
-                      {property.tag}
-                    </span>
-                  ) : <span />}
+                {/* Badges Bar */}
+                <div className="absolute top-4 right-4 flex items-center justify-end pointer-events-none">
                   <span className="bg-white/95 backdrop-blur-md px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-bold text-primary shadow uppercase tracking-wider">
                     {property.type}
                   </span>

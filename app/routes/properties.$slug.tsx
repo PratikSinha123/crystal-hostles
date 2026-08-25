@@ -79,10 +79,7 @@ export default function PropertyDetail() {
               <span className="text-accent-light font-semibold">{property.name}</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="bg-accent/20 border border-accent/40 text-accent-light px-3 py-1 rounded-full font-bold uppercase tracking-wider text-[11px]">
-                {property.tag || "Premium Residence"}
-              </span>
-              <span className="bg-white/10 px-3 py-1 rounded-full text-cream font-medium">
+              <span className="bg-white/10 px-3 py-1 rounded-full text-cream font-medium text-xs">
                 {property.type}
               </span>
             </div>
