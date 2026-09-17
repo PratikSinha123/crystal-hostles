@@ -1,4 +1,4 @@
-import { Form, useActionData } from "react-router";
+import { Form, useActionData, Link } from "react-router";
 import { properties, leadership } from "../data";
 
 export function meta() {
@@ -39,11 +39,9 @@ export default function Contact() {
         
         <div className="text-center mb-16">
           <span className="text-accent-dark text-xs uppercase tracking-widest font-bold block mb-2">Admissions & Inquiries</span>
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-4">Contact The Crystal Hostels</h1>
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-4">Contact Crystal Hostels Dehradun — Hostel Admissions & Visits</h1>
           <div className="w-24 h-1 bg-accent mx-auto mb-6"></div>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Ready to experience luxury student living in Dehradun? Contact our leadership and admissions desk directly.
-          </p>
+          <p className="text-taupe text-lg max-w-2xl mx-auto">Get in touch for admissions, campus tours & room bookings at our luxury student hostels in Dehradun near UPES campus.</p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 bg-white rounded-3xl shadow-xl overflow-hidden border border-cream-dark">
@@ -101,6 +99,14 @@ export default function Contact() {
                       {leadership.instagramHandle}
                     </a>
                   </div>
+                </div>
+
+                <div className="mt-6 pt-6 border-t border-beige/50">
+                  <h3 className="font-serif font-bold text-primary mb-2">Explore Our Hostels</h3>
+                  <p className="text-taupe text-sm mb-3">View our luxury student hostels in Dehradun before booking</p>
+                  <Link to="/properties" className="inline-flex items-center gap-2 text-accent-dark font-bold text-sm hover:text-primary transition-colors">
+                    View All Properties ↗
+                  </Link>
                 </div>
               </div>
             </div>

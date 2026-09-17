@@ -28,10 +28,10 @@ export default function About() {
         {/* Header */}
         <div className="text-center mb-16">
           <span className="text-accent-dark text-xs uppercase tracking-widest font-bold block mb-2">Our Heritage & Leadership</span>
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-4">About The Crystal Hostels</h1>
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-4">About Crystal Hostels Dehradun — 16+ Years of Student Living Excellence</h1>
           <div className="w-24 h-1 bg-accent mx-auto mb-6"></div>
           <p className="text-lg md:text-xl text-gray-600 font-light max-w-2xl mx-auto">
-            16 years of vision, dedication, and building Dehradun's premier luxury student residences.
+            16 years of vision, dedication, and building Dehradun's premier luxury student residences — the most trusted student hostels in Dehradun near UPES campus.
           </p>
         </div>
 
@@ -44,7 +44,7 @@ export default function About() {
                 <div className="absolute -inset-1.5 bg-gradient-to-r from-accent to-accent-light rounded-3xl blur opacity-75"></div>
                 <img 
                   src={leadership.founder.image} 
-                  alt={leadership.founder.name}
+                  alt={`${leadership.founder.name} - Founder of Crystal Hostels Dehradun`}
                   className="relative w-64 h-80 object-cover object-top rounded-2xl shadow-2xl border-2 border-accent"
                 />
               </div>
@@ -94,7 +94,7 @@ export default function About() {
               <div className="flex items-center gap-5">
                 <img 
                   src={leadership.son.image} 
-                  alt="Jasleen Singh"
+                  alt="Jasleen Singh - Managing Director of Crystal Hostels Dehradun"
                   className="w-24 h-24 sm:w-28 sm:h-28 object-cover object-top rounded-2xl border-2 border-accent shadow-md"
                 />
                 <div>
@@ -120,7 +120,7 @@ export default function About() {
               <div className="flex items-center gap-5">
                 <img 
                   src={leadership.coDirector.image} 
-                  alt="Aman Kaur"
+                  alt="Aman Kaur - Director of Operations at Crystal Hostels Dehradun"
                   className="w-24 h-24 sm:w-28 sm:h-28 object-cover object-top rounded-2xl border-2 border-accent shadow-md"
                 />
                 <div>
@@ -152,7 +152,7 @@ export default function About() {
               <div className="w-14 h-14 bg-accent/20 text-accent-dark rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
                 🛡️
               </div>
-              <h4 className="text-xl font-bold text-primary mb-2">Uncompromising Safety</h4>
+              <h3 className="text-xl font-bold text-primary mb-2">Uncompromising Safety</h3>
               <p className="text-sm text-gray-600">Round-the-clock CCTV, biometric security, verified warden oversight, and high-standard protocols.</p>
             </div>
 
@@ -160,7 +160,7 @@ export default function About() {
               <div className="w-14 h-14 bg-accent/20 text-accent-dark rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
                 🍲
               </div>
-              <h4 className="text-xl font-bold text-primary mb-2">Nutritious Dining</h4>
+              <h3 className="text-xl font-bold text-primary mb-2">Nutritious Dining</h3>
               <p className="text-sm text-gray-600">Pure, hygienic, and wholesome 4-time meals crafted with fresh ingredients to nourish mind and body.</p>
             </div>
 
@@ -168,17 +168,24 @@ export default function About() {
               <div className="w-14 h-14 bg-accent/20 text-accent-dark rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
                 ✨
               </div>
-              <h4 className="text-xl font-bold text-primary mb-2">Luxury Comfort</h4>
+              <h3 className="text-xl font-bold text-primary mb-2">Luxury Comfort</h3>
               <p className="text-sm text-gray-600">Ergonomic study suites, private balconies, climate-controlled AC rooms, and private entertainment lounges.</p>
             </div>
           </div>
         </div>
 
+        <div className="text-center py-8 mb-8">
+          <p className="text-taupe mb-4">Explore our luxury student hostels in Dehradun near UPES campus</p>
+          <Link to="/properties" className="inline-block bg-accent hover:bg-accent-dark text-primary-dark text-sm uppercase tracking-wider font-bold px-8 py-3 rounded-full shadow transition-all transform hover:scale-105">
+            View All Hostels
+          </Link>
+        </div>
+
         {/* 4. Connect with Us on Instagram & Visit */}
         <div className="text-center bg-cream-dark p-10 rounded-3xl border border-beige space-y-6">
-          <h3 className="text-2xl md:text-3xl font-serif font-bold text-primary">
+          <h2 className="text-2xl md:text-3xl font-serif font-bold text-primary">
             Connect With Our Leadership
-          </h3>
+          </h2>
           <p className="text-gray-600 max-w-xl mx-auto text-sm md:text-base">
             Follow our vibrant community, hostel events, student celebrations, and live tours on Instagram.
           </p>

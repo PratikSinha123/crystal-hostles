@@ -62,8 +62,8 @@ export const properties: Property[] = [
     name: "Crystal Grand",
     slug: "crystal-grand",
     type: "Girls Hostel",
-    shortDescription: "Our flagship property featuring elegant architecture with golden ambient lighting and private balconies.",
-    description: "Our flagship property featuring elegant architecture with golden ambient lighting, multi-story building with private balconies on every floor. Designer interiors with premium wallpaper, executive furniture, marble-finished bathrooms, and a dedicated executive lounge.",
+    shortDescription: "Our flagship girls hostel in Dehradun near UPES Bidholi, featuring elegant architecture with golden ambient lighting and private balconies.",
+    description: "Crystal Grand is Dehradun's premier luxury girls hostel, located near UPES campus in Bidholi. Featuring elegant architecture with golden ambient lighting, a multi-story building with private balconies on every floor, designer interiors with premium wallpaper, executive furniture, marble-finished bathrooms, and a dedicated executive lounge.",
     roomTypes: [
       { name: "Twin Sharing Room", occupancy: "2 Students", details: "Two single beds, ergonomic study desks, individual wardrobes, AC, balcony access" },
       { name: "Single Occupancy Room", occupancy: "1 Student", details: "Private room, ergonomic workstation, designer wardrobe, AC, private balcony" }
@@ -93,8 +93,8 @@ export const properties: Property[] = [
     name: "Crystal Elemento",
     slug: "crystal-elemento",
     type: "Girls Hostel",
-    shortDescription: "Next-gen luxury hostel featuring a Private Dolby Atmos Cinema Theatre, 24/7 snack station, and modern aesthetics.",
-    description: "The newest crown jewel of Crystal Hostels located just 100 meters from UPES campus. Featuring state-of-the-art infrastructure, a private Dolby Atmos entertainment theatre, smart digital study zones, 24/7 vending machine lounge, and premium furnished suites.",
+    shortDescription: "Next-gen luxury girls hostel near UPES Dehradun featuring a Private Dolby Atmos Cinema Theatre, 24/7 snack station, and modern aesthetics.",
+    description: "Crystal Elemento is the newest luxury girls hostel in Dehradun, located just 100 meters from UPES campus. Featuring state-of-the-art student accommodation with a private Dolby Atmos entertainment theatre, smart digital study zones, 24/7 vending machine lounge, and premium furnished suites.",
     roomTypes: [
       { name: "Executive Twin Sharing", occupancy: "2 Students", details: "Spacious layout, custom woodwork, acoustic insulation, study station" },
       { name: "Deluxe Triple Sharing", occupancy: "3 Students", details: "Comfortable beds, individual storage closets, attached luxury bathroom" },
@@ -122,8 +122,8 @@ export const properties: Property[] = [
     name: "Crystal King",
     slug: "crystal-king",
     type: "Boys Hostel",
-    shortDescription: "Modern boys' hostel with contemporary interiors and stunning mountain views.",
-    description: "Modern boys' hostel with contemporary grey and wood interiors. Stunning mountain views from every room with floor-to-ceiling windows. Sleek design with cove lighting and premium furnishings.",
+    shortDescription: "Modern boys hostel near UPES Dehradun with contemporary interiors, stunning mountain views, and premium furnishings.",
+    description: "Crystal King is a premium boys hostel in Dehradun near UPES campus, featuring contemporary grey and wood interiors. Stunning mountain views from every room with floor-to-ceiling windows, sleek design with cove lighting, and premium student accommodation furnishings.",
     roomTypes: [
       { name: "Twin Sharing Room", occupancy: "2 Students", details: "Comfortable bedding, individual desks, wardrobes, attached bathroom" },
       { name: "Triple Sharing Room", occupancy: "3 Students", details: "Spacious room, dedicated study corners, balcony view" }
@@ -152,8 +152,8 @@ export const properties: Property[] = [
     name: "Crystal Queen",
     slug: "crystal-queen",
     type: "Girls Hostel",
-    shortDescription: "Exclusively for girls, featuring breathtaking panoramic mountain views and airy rooms.",
-    description: "Exclusively for girls, featuring a modern building with blue-railed balconies and breathtaking panoramic mountain views. Bright, airy rooms with large windows overlooking lush green valleys, protected with top-tier multi-level security.",
+    shortDescription: "Exclusive girls hostel near UPES Dehradun with panoramic mountain views, modern design, and top-tier security.",
+    description: "Crystal Queen is an exclusive girls hostel in Dehradun near UPES campus, featuring a modern building with blue-railed balconies and breathtaking panoramic mountain views. Bright, airy student rooms with large windows overlooking lush green valleys, protected with top-tier multi-level security.",
     roomTypes: [
       { name: "Twin Sharing Room", occupancy: "2 Students", details: "Bright airy space, plush beds, study consoles, hill views" },
       { name: "Triple Sharing Room", occupancy: "3 Students", details: "Well-ventilated, ample storage, attached modern bathroom" }
@@ -181,8 +181,8 @@ export const properties: Property[] = [
     name: "Crystal Castle",
     slug: "crystal-castle",
     type: "Boys Hostel",
-    shortDescription: "Spacious boys' hostel with warm wood accents and stunning hill views.",
-    description: "Spacious boys' hostel with warm wood accents and modern furnishings. Large windows bring in natural light and stunning hill views. Rooms feature elegant bedding, study areas, and full-length mirrors.",
+    shortDescription: "Spacious boys hostel near UPES Dehradun with warm wood accents, hill views, and modern student amenities.",
+    description: "Crystal Castle is a spacious boys hostel in Dehradun near UPES campus, featuring warm wood accents and modern furnishings. Large windows bring in natural light and stunning hill views. Student rooms feature elegant bedding, dedicated study areas, and full-length mirrors.",
     roomTypes: [
       { name: "Twin Sharing Room", occupancy: "2 Students", details: "Wood-finished interiors, ergonomic workstations, attached washroom" },
       { name: "Triple Sharing Room", occupancy: "3 Students", details: "Spacious layout with personal storage and hill view windows" }

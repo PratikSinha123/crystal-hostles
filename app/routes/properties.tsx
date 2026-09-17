@@ -28,11 +28,9 @@ export default function Properties() {
         {/* Page Header */}
         <div className="text-center mb-16">
           <span className="text-accent-dark text-xs uppercase tracking-widest font-bold block mb-2">Residences & Campus Living</span>
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-4">Our Luxury Properties</h1>
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-4">Luxury Student Hostels in Dehradun Near UPES Campus</h1>
           <div className="w-24 h-1 bg-accent mx-auto mb-6"></div>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto font-light">
-            Each of our distinct residences offers exceptional safety, panoramic Himalayan views, nutritious multi-cuisine dining, and modern comfort near UPES Dehradun.
-          </p>
+          <p className="text-taupe text-lg max-w-3xl mx-auto mt-4">Browse all Crystal Hostels properties — premium boys & girls hostels in Dehradun near UPES campus in Bidholi & Kandoli. 16+ years of trust in luxury student accommodation.</p>
         </div>
 
         {/* Property Cards */}
@@ -49,7 +47,7 @@ export default function Properties() {
                 </div>
                 <img 
                   src={property.image} 
-                  alt={property.name} 
+                  alt={`${property.name} - ${property.type} near UPES Dehradun`} 
                   className="absolute inset-0 w-full h-full object-cover opacity-95 group-hover:scale-105 transition-transform duration-700"
                   onError={(e) => {
                     (e.target as HTMLImageElement).style.display = 'none';

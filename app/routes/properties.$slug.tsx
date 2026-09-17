@@ -136,7 +136,7 @@ export default function PropertyDetail() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
             <div>
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif font-bold text-white leading-tight">
-                {property.name}
+                {property.name} — {property.type} in Dehradun
               </h1>
               <p className="text-cream/80 text-base sm:text-lg mt-2 flex items-center gap-2">
                 <span>📍</span> Near UPES Campus, Dehradun, Uttarakhand
@@ -163,7 +163,7 @@ export default function PropertyDetail() {
           <div className="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-accent/40 bg-black/40 h-[400px] sm:h-[520px] md:h-[600px] group">
             <img 
               src={property.gallery[selectedImageIndex]?.url || property.image} 
-              alt={property.gallery[selectedImageIndex]?.title || property.name}
+              alt={`${property.name} ${property.type} Dehradun - ${property.gallery[selectedImageIndex]?.title || property.name}`}
               className="w-full h-full object-cover transition-all duration-700 group-hover:scale-105 cursor-pointer"
               onClick={() => openLightbox(selectedImageIndex)}
             />
@@ -176,9 +176,9 @@ export default function PropertyDetail() {
                 <span className="bg-accent/90 text-primary-dark text-xs font-bold px-3 py-1 rounded-md uppercase tracking-wider mb-2 inline-block">
                   {property.gallery[selectedImageIndex]?.category || "Photo"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-serif font-bold text-white drop-shadow-md">
+                <p className="text-xl sm:text-2xl font-serif font-bold text-white drop-shadow-md">
                   {property.gallery[selectedImageIndex]?.title}
-                </h3>
+                </p>
               </div>
 
               <div className="bg-black/60 backdrop-blur-md px-4 py-2 rounded-xl border border-white/20 text-xs font-semibold text-cream">
@@ -305,7 +305,7 @@ export default function PropertyDetail() {
                     >
                       <img 
                         src={photo.url} 
-                        alt={photo.title}
+                        alt={`${property.name} Dehradun - ${photo.title}`}
                         className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                         loading="lazy"
                       />
@@ -316,9 +316,9 @@ export default function PropertyDetail() {
                           {photo.category}
                         </span>
                         <div>
-                          <h4 className="text-white font-serif font-bold text-base leading-snug">
+                          <h3 className="text-white font-serif font-bold text-base leading-snug">
                             {photo.title}
-                          </h4>
+                          </h3>
                           <span className="text-accent-light text-xs font-medium mt-1 inline-flex items-center gap-1">
                             <span>Click for full view</span> 🔍
                           </span>
@@ -400,21 +400,39 @@ export default function PropertyDetail() {
               </div>
             </section>
 
+            {/* Related Hostels in Dehradun */}
+            <section className="mt-16 mb-8">
+              <h2 className="text-2xl md:text-3xl font-serif font-bold text-primary mb-8">Other Hostels in Dehradun Near UPES</h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                {properties.filter(p => p.slug !== property.slug).map((p) => (
+                  <Link key={p.slug} to={`/properties/${p.slug}`} className="group bg-white rounded-2xl overflow-hidden border border-beige/50 shadow-sm hover:shadow-lg transition-all">
+                    <div className="aspect-[4/3] overflow-hidden">
+                      <img src={p.image} alt={`${p.name} - ${p.type} near UPES Dehradun`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    </div>
+                    <div className="p-4">
+                      <h3 className="font-serif font-bold text-primary text-sm">{p.name}</h3>
+                      <p className="text-xs text-taupe mt-1">{p.type} • Dehradun</p>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </section>
+
             {/* Direct Leadership Guarantee */}
             <section className="bg-gradient-to-br from-primary-dark to-primary text-white p-8 sm:p-10 rounded-3xl border border-accent/40 shadow-xl relative overflow-hidden">
               <div className="flex flex-col sm:flex-row items-center gap-6 relative z-10">
                 <img 
                   src="/images/father-son-family.jpg" 
-                  alt="Leadership Legacy"
+                  alt="Crystal Hostels Dehradun - Founded by Mr. Inderpal Singh"
                   className="w-28 h-28 sm:w-32 sm:h-32 object-cover rounded-2xl border-2 border-accent shadow-lg flex-shrink-0"
                 />
                 <div className="space-y-2">
                   <span className="text-accent-light text-xs uppercase font-bold tracking-wider">
                     Direct Family Management
                   </span>
-                  <h3 className="text-2xl font-serif font-bold text-white">
+                  <h2 className="text-2xl font-serif font-bold text-white">
                     Personalized Care & Uncompromising Security
-                  </h3>
+                  </h2>
                   <p className="text-sm text-cream/90 font-light leading-relaxed">
                     Under the visionary guidance of <strong>{leadership.founder.name}</strong> and Managing Director <strong>{leadership.son.name}</strong>, every resident at {property.name} receives immediate attention, nutritious home-style food, and round-the-clock safety.
                   </p>
@@ -430,7 +448,7 @@ export default function PropertyDetail() {
               
               <div className="space-y-1">
                 <span className="text-accent-dark text-xs uppercase font-bold tracking-wider">Session 2026-27</span>
-                <h3 className="text-2xl font-serif font-bold text-primary">Inquire / Book a Visit</h3>
+                <h2 className="text-2xl font-serif font-bold text-primary">Inquire / Book a Visit</h2>
                 <p className="text-xs text-gray-500">
                   Connect directly with the admissions team for <strong>{property.name}</strong>.
                 </p>

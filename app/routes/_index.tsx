@@ -80,6 +80,19 @@ export function meta() {
         "keywords": "hostels in Dehradun, hostel near UPES, student hostel Dehradun, luxury hostel, girls hostel Dehradun, boys hostel Dehradun"
       }
     },
+    {
+      "script:ld+json": {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What are the best hostels near UPES in Dehradun?", "acceptedAnswer": { "@type": "Answer", "text": "Crystal Hostels offers 5 premium student hostels near UPES campus in Dehradun — Crystal Grand, Crystal Elemento, Crystal Queen (girls hostels in Bidholi), and Crystal King, Crystal Castle (boys hostels). All located within walking distance of UPES campus." } },
+          { "@type": "Question", "name": "What amenities do Crystal Hostels in Dehradun provide?", "acceptedAnswer": { "@type": "Answer", "text": "All Crystal Hostels in Dehradun include fully furnished AC rooms, high-speed Wi-Fi, gourmet meals, 24/7 CCTV security, biometric access, daily housekeeping, study lounges, and laundry services. Crystal Elemento also features a private Dolby Atmos cinema theatre." } },
+          { "@type": "Question", "name": "Are there separate girls and boys hostels near UPES Dehradun?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Crystal Hostels operates dedicated girls hostels (Crystal Grand, Crystal Elemento, Crystal Queen) and boys hostels (Crystal King, Crystal Castle) near UPES campus in Dehradun, each with gender-specific security and management." } },
+          { "@type": "Question", "name": "How far are Crystal Hostels from UPES campus in Dehradun?", "acceptedAnswer": { "@type": "Answer", "text": "Crystal Hostels are located in Bidholi and Kandoli, Dehradun — within 100 meters to 1 km of UPES campus. Crystal Elemento is the closest at just 100 meters from the UPES gate." } },
+          { "@type": "Question", "name": "What is the admission process for hostels near UPES Dehradun?", "acceptedAnswer": { "@type": "Answer", "text": "Contact Crystal Hostels at +91 97595 54445 or fill out the inquiry form on our website. You can also schedule a campus visit to tour our luxury student hostels in Dehradun before booking." } }
+        ]
+      }
+    }
   ];
 }
 
@@ -376,10 +389,10 @@ export default function Home() {
               The Leadership & Legacy
             </span>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif font-bold text-white tracking-tight leading-tight">
-              Welcome to <span className="text-accent-light italic">The Crystal Hostels</span>
+              Luxury Student Hostels in Dehradun <span className="block text-accent">Near UPES Campus</span>
             </h1>
             <p className="mt-4 text-base sm:text-xl text-cream/90 font-light max-w-2xl mx-auto">
-              Built on 16 years of vision, family trust, and an unwavering commitment to quality living for students.
+              Dehradun's most trusted student hostels near UPES — 16+ years of excellence in luxury student accommodation. Premium girls & boys hostels in Bidholi & Kandoli with gourmet meals, 24/7 security, Wi-Fi, and AC.
             </p>
           </div>
 
@@ -396,7 +409,7 @@ export default function Home() {
                   <div className="relative flex-shrink-0">
                     <img
                       src={leadership.founder.image}
-                      alt={leadership.founder.name}
+                      alt={`${leadership.founder.name} - Founder of Crystal Hostels Dehradun`}
                       className="w-44 h-56 sm:w-48 sm:h-60 object-cover rounded-2xl border-2 border-accent/60 shadow-xl"
                     />
                     <span className="absolute bottom-2 left-2 right-2 bg-black/80 backdrop-blur-sm text-accent-light text-[11px] font-bold text-center py-1 rounded-lg">
@@ -463,7 +476,7 @@ export default function Home() {
                   <div className="w-28 h-32 sm:w-32 sm:h-36 rounded-2xl overflow-hidden border-2 border-accent/60 shadow-lg flex-shrink-0 bg-black/40">
                     <img
                       src={leadership.son.image}
-                      alt={leadership.son.name}
+                      alt={`${leadership.son.name} - Managing Director Crystal Hostels Dehradun`}
                       className="w-full h-full object-cover object-top"
                     />
                   </div>
@@ -569,7 +582,7 @@ export default function Home() {
                 </div>
                 <img 
                   src={property.image} 
-                  alt={property.name} 
+                  alt={`${property.name} - ${property.type} near UPES Dehradun`}
                   className="absolute inset-0 w-full h-full object-cover opacity-95 group-hover:scale-105 transition-transform duration-700"
                   onError={(e) => {
                     (e.target as HTMLImageElement).style.display = 'none';
@@ -734,11 +747,39 @@ export default function Home() {
                     {t.name.charAt(0)}
                   </div>
                   <div>
-                    <h4 className="font-bold text-primary text-sm">{t.name}</h4>
+                    <p className="font-bold text-primary text-sm">{t.name}</p>
                     <span className="text-xs text-gray-500">{t.property} • {t.year}</span>
                   </div>
                 </div>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ─────────────────────────────────────────────────────────────
+          FAQS
+         ───────────────────────────────────────────────────────────── */}
+      <section className="py-20 bg-cream">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary text-center mb-12">
+            Frequently Asked Questions About Hostels in Dehradun
+          </h2>
+          <div className="space-y-6">
+            {[
+              { q: "What are the best hostels near UPES in Dehradun?", a: "Crystal Hostels offers 5 premium student hostels near UPES campus in Dehradun — Crystal Grand, Crystal Elemento, Crystal Queen (girls hostels in Bidholi), and Crystal King, Crystal Castle (boys hostels). All located within walking distance of UPES campus." },
+              { q: "What amenities do Crystal Hostels in Dehradun provide?", a: "All Crystal Hostels in Dehradun include fully furnished AC rooms, high-speed Wi-Fi, gourmet meals, 24/7 CCTV security, biometric access, daily housekeeping, study lounges, and laundry services. Crystal Elemento also features a private Dolby Atmos cinema theatre." },
+              { q: "Are there separate girls and boys hostels near UPES Dehradun?", a: "Yes! Crystal Hostels operates dedicated girls hostels (Crystal Grand, Crystal Elemento, Crystal Queen) and boys hostels (Crystal King, Crystal Castle) near UPES campus in Dehradun, each with gender-specific security and management." },
+              { q: "How far are Crystal Hostels from UPES campus in Dehradun?", a: "Crystal Hostels are located in Bidholi and Kandoli, Dehradun — within 100 meters to 1 km of UPES campus. Crystal Elemento is the closest at just 100 meters from the UPES gate." },
+              { q: "What is the admission process for hostels near UPES Dehradun?", a: "Contact Crystal Hostels at +91 97595 54445 or fill out the inquiry form on our website. You can also schedule a campus visit to tour our luxury student hostels in Dehradun before booking." },
+            ].map((faq, i) => (
+              <details key={i} className="bg-white rounded-2xl shadow-sm border border-beige/50 overflow-hidden group">
+                <summary className="px-6 py-5 cursor-pointer font-semibold text-primary hover:text-accent transition-colors text-sm sm:text-base flex items-center justify-between">
+                  {faq.q}
+                  <span className="ml-4 text-accent group-open:rotate-45 transition-transform text-xl">+</span>
+                </summary>
+                <p className="px-6 pb-5 text-taupe text-sm leading-relaxed">{faq.a}</p>
+              </details>
             ))}
           </div>
         </div>

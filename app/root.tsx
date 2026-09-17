@@ -82,7 +82,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 <Link to="/" className="text-2xl font-serif font-bold text-primary flex items-center gap-3">
                   <img 
                     src="/images/crystal-logo.jpg" 
-                    alt="Crystal Hostels Logo" 
+                    alt="Crystal Hostels - Luxury Student Hostels in Dehradun" 
                     className="w-12 h-12 rounded-full object-cover border border-accent/40 shadow-sm"
                   />
                   <div className="flex flex-col">
@@ -178,11 +178,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <div className="grid grid-cols-1 md:grid-cols-12 gap-10 border-b border-taupe/30 pb-12">
               
               {/* Brand Col */}
-              <div className="md:col-span-5 space-y-4">
+              <div className="md:col-span-4 space-y-4">
                 <Link to="/" className="text-2xl font-serif font-bold text-white flex items-center gap-3">
                   <img 
                     src="/images/crystal-logo.jpg" 
-                    alt="Crystal Hostels Logo" 
+                    alt="Crystal Hostels - Luxury Student Hostels in Dehradun" 
                     className="w-12 h-12 rounded-full object-cover border border-accent/60 shadow"
                   />
                   <span>Crystal Hostels</span>
@@ -203,7 +203,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               </div>
               
               {/* Quick Links */}
-              <div className="md:col-span-3">
+              <div className="md:col-span-2">
                 <h3 className="text-sm font-serif text-white font-semibold mb-4 uppercase tracking-wider">Navigation</h3>
                 <ul className="space-y-2.5 text-sm">
                   {navLinks.map((link) => (
@@ -216,8 +216,20 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 </ul>
               </div>
 
+              {/* Our Hostels */}
+              <div className="md:col-span-3">
+                <h3 className="text-sm font-serif text-white font-semibold mb-4 uppercase tracking-wider">Our Hostels in Dehradun</h3>
+                <ul className="space-y-2.5 text-sm">
+                  <li><Link to="/properties/crystal-grand" className="text-beige hover:text-accent transition-colors">Crystal Grand — Girls Hostel</Link></li>
+                  <li><Link to="/properties/crystal-elemento" className="text-beige hover:text-accent transition-colors">Crystal Elemento — Girls Hostel</Link></li>
+                  <li><Link to="/properties/crystal-king" className="text-beige hover:text-accent transition-colors">Crystal King — Boys Hostel</Link></li>
+                  <li><Link to="/properties/crystal-queen" className="text-beige hover:text-accent transition-colors">Crystal Queen — Girls Hostel</Link></li>
+                  <li><Link to="/properties/crystal-castle" className="text-beige hover:text-accent transition-colors">Crystal Castle — Boys Hostel</Link></li>
+                </ul>
+              </div>
+
               {/* Contact Information */}
-              <div className="md:col-span-4 space-y-3">
+              <div className="md:col-span-3 space-y-3">
                 <h3 className="text-sm font-serif text-white font-semibold mb-4 uppercase tracking-wider">Admissions & Helplines</h3>
                 <ul className="space-y-3 text-sm text-beige">
                   <li className="flex items-start gap-3">
