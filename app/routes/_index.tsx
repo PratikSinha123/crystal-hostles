@@ -13,8 +13,8 @@ export function meta() {
     { property: "og:site_name", content: "Crystal Hostels" },
     { property: "og:title", content: "Crystal Hostels | Best Hostels in Dehradun Near UPES" },
     { property: "og:description", content: "Dehradun's #1 luxury student hostels near UPES. 16+ years of trust. Premium rooms, gourmet meals, 24/7 security. Admissions open!" },
-    { property: "og:url", content: "https://crystalhostels.in/" },
-    { property: "og:image", content: "https://crystalhostels.in/images/crystal-logo-highres.jpg" },
+    { property: "og:url", content: "https://crystalhostles.in/" },
+    { property: "og:image", content: "https://crystalhostles.in/images/crystal-logo-highres.jpg" },
     { property: "og:image:alt", content: "Crystal Hostels — Luxury Student Living in Dehradun" },
     { property: "og:locale", content: "en_IN" },
 
@@ -22,7 +22,7 @@ export function meta() {
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Crystal Hostels | Best Hostels in Dehradun Near UPES" },
     { name: "twitter:description", content: "Dehradun's #1 luxury student hostels near UPES. 16+ years of trust. Premium rooms, gourmet meals, 24/7 security." },
-    { name: "twitter:image", content: "https://crystalhostels.in/images/crystal-logo-highres.jpg" },
+    { name: "twitter:image", content: "https://crystalhostles.in/images/crystal-logo-highres.jpg" },
 
     // JSON-LD Structured Data — LocalBusiness + Hostel
     {
@@ -32,9 +32,9 @@ export function meta() {
         "name": "Crystal Hostels",
         "alternateName": "The Crystal Hostels Dehradun",
         "description": "Dehradun's premier luxury student hostels near UPES campus. 16+ years of excellence in student accommodation with premium rooms, gourmet meals, 24/7 security, Wi-Fi, and AC.",
-        "url": "https://crystalhostels.in",
-        "logo": "https://crystalhostels.in/images/crystal-logo-highres.jpg",
-        "image": "https://crystalhostels.in/images/crystal-logo-highres.jpg",
+        "url": "https://crystalhostles.in",
+        "logo": "https://crystalhostles.in/images/crystal-logo-highres.jpg",
+        "image": "https://crystalhostles.in/images/crystal-logo-highres.jpg",
         "telephone": ["+919759554445", "+919759554444"],
         "address": {
           "@type": "PostalAddress",

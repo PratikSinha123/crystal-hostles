@@ -50,7 +50,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <meta name="geo.placename" content="Dehradun, Uttarakhand" />
         <meta name="geo.position" content="30.3917;78.0789" />
         <meta name="ICBM" content="30.3917, 78.0789" />
-        <link rel="canonical" href={`https://crystalhostels.in${location.pathname}`} />
+        <link rel="canonical" href={`https://crystalhostles.in${location.pathname}`} />
         <Meta />
         <Links />
       </head>

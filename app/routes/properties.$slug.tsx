@@ -8,8 +8,8 @@ export function meta({ params }: { params: { slug?: string } }) {
 
   const title = `${property.name} — ${property.type} in Dehradun | Crystal Hostels Near UPES`;
   const description = `${property.name} by Crystal Hostels — ${property.description} Located near UPES campus, Dehradun. Admissions open!`;
-  const url = `https://crystalhostels.in/properties/${property.slug}`;
-  const image = `https://crystalhostels.in${property.image}`;
+  const url = `https://crystalhostles.in/properties/${property.slug}`;
+  const image = `https://crystalhostles.in${property.image}`;
 
   return [
     { title },
@@ -51,7 +51,7 @@ export function meta({ params }: { params: { slug?: string } }) {
         "parentOrganization": {
           "@type": "Organization",
           "name": "Crystal Hostels",
-          "url": "https://crystalhostels.in"
+          "url": "https://crystalhostles.in"
         }
       }
     },

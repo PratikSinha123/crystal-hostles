@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://crystalhostels.in/sitemap.xml
+Sitemap: https://crystalhostles.in/sitemap.xml

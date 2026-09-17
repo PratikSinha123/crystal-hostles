@@ -10,13 +10,13 @@ export function meta() {
     { property: "og:site_name", content: "Crystal Hostels" },
     { property: "og:title", content: "All Hostels & Properties in Dehradun | Crystal Hostels" },
     { property: "og:description", content: "Browse all Crystal Hostels properties — luxury boys & girls hostels near UPES Dehradun." },
-    { property: "og:url", content: "https://crystalhostels.in/properties" },
-    { property: "og:image", content: "https://crystalhostels.in/images/crystal-logo-highres.jpg" },
+    { property: "og:url", content: "https://crystalhostles.in/properties" },
+    { property: "og:image", content: "https://crystalhostles.in/images/crystal-logo-highres.jpg" },
     { property: "og:locale", content: "en_IN" },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "All Hostels & Properties | Crystal Hostels Dehradun" },
     { name: "twitter:description", content: "Browse all Crystal Hostels properties — luxury boys & girls hostels near UPES Dehradun." },
-    { name: "twitter:image", content: "https://crystalhostels.in/images/crystal-logo-highres.jpg" },
+    { name: "twitter:image", content: "https://crystalhostles.in/images/crystal-logo-highres.jpg" },
   ];
 }
 
