@@ -3,8 +3,20 @@ import { properties, leadership } from "../data";
 
 export function meta() {
   return [
-    { title: "Contact Us | The Crystal Hostels Dehradun" },
-    { name: "description", content: "Get in touch with Crystal Hostels for admissions, tours, and inquiries near UPES Dehradun." },
+    { title: "Contact & Admissions | Crystal Hostels Dehradun — Book Your Room" },
+    { name: "description", content: "Contact Crystal Hostels for admissions, campus tours & room bookings. Hostels near UPES Dehradun in Bidholi & Kandoli. Call +91 97595 54445. Admissions open for boys & girls hostels!" },
+    { name: "keywords", content: "Crystal Hostels contact, hostel admission Dehradun, book hostel near UPES, hostel inquiry Dehradun, Crystal Hostels phone number, hostel Bidholi contact, hostel Kandoli contact" },
+    { property: "og:type", content: "website" },
+    { property: "og:site_name", content: "Crystal Hostels" },
+    { property: "og:title", content: "Contact & Admissions | Crystal Hostels Dehradun" },
+    { property: "og:description", content: "Contact Crystal Hostels for admissions & room bookings near UPES Dehradun. Call +91 97595 54445." },
+    { property: "og:url", content: "https://crystalhostels.in/contact" },
+    { property: "og:image", content: "https://crystalhostels.in/images/crystal-logo-highres.jpg" },
+    { property: "og:locale", content: "en_IN" },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: "Contact & Admissions | Crystal Hostels Dehradun" },
+    { name: "twitter:description", content: "Contact Crystal Hostels for admissions & room bookings near UPES Dehradun." },
+    { name: "twitter:image", content: "https://crystalhostels.in/images/crystal-logo-highres.jpg" },
   ];
 }
 

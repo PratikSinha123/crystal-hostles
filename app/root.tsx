@@ -42,6 +42,15 @@ export function Layout({ children }: { children: React.ReactNode }) {
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#3d2e22" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+        <meta name="keywords" content="hostels in Dehradun, hostel near UPES, student hostel Dehradun, girls hostel Dehradun, boys hostel Dehradun, luxury hostel Dehradun, PG in Dehradun, hostel near UPES Bidholi, hostel near UPES Kandoli, Crystal Hostels, Crystal Grand, Crystal Elemento, Crystal King, Crystal Queen, Crystal Castle, student accommodation Dehradun, best hostel Dehradun, paying guest Dehradun" />
+        <meta name="author" content="Crystal Hostels" />
+        <meta name="geo.region" content="IN-UK" />
+        <meta name="geo.placename" content="Dehradun, Uttarakhand" />
+        <meta name="geo.position" content="30.3917;78.0789" />
+        <meta name="ICBM" content="30.3917, 78.0789" />
+        <link rel="canonical" href={`https://crystalhostels.in${location.pathname}`} />
         <Meta />
         <Links />
       </head>

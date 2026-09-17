@@ -4,8 +4,82 @@ import { properties, leadership } from "../data";
 
 export function meta() {
   return [
-    { title: "Crystal Hostels | Luxury Student Living in Dehradun" },
-    { name: "description", content: "Founded by Mr. Inderpal Singh & led by Jasleen Singh. 16+ years of excellence in luxury student housing near UPES Dehradun." },
+    { title: "Crystal Hostels | Best Hostels in Dehradun Near UPES | Luxury Student Living" },
+    { name: "description", content: "Crystal Hostels — Dehradun's #1 luxury student hostels near UPES. 16+ years of trust. Premium rooms, gourmet meals, 24/7 security, Wi-Fi, AC & more. Girls & boys hostels in Bidholi & Kandoli, Dehradun. Admissions open!" },
+    { name: "keywords", content: "hostels in Dehradun, best hostel Dehradun, hostel near UPES, student hostel Dehradun, girls hostel Dehradun, boys hostel Dehradun, luxury hostel Dehradun, PG in Dehradun, Crystal Hostels, hostel near UPES Bidholi, hostel Kandoli Dehradun, student accommodation Dehradun, paying guest near UPES" },
+
+    // Open Graph
+    { property: "og:type", content: "website" },
+    { property: "og:site_name", content: "Crystal Hostels" },
+    { property: "og:title", content: "Crystal Hostels | Best Hostels in Dehradun Near UPES" },
+    { property: "og:description", content: "Dehradun's #1 luxury student hostels near UPES. 16+ years of trust. Premium rooms, gourmet meals, 24/7 security. Admissions open!" },
+    { property: "og:url", content: "https://crystalhostels.in/" },
+    { property: "og:image", content: "https://crystalhostels.in/images/crystal-logo-highres.jpg" },
+    { property: "og:image:alt", content: "Crystal Hostels — Luxury Student Living in Dehradun" },
+    { property: "og:locale", content: "en_IN" },
+
+    // Twitter Card
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: "Crystal Hostels | Best Hostels in Dehradun Near UPES" },
+    { name: "twitter:description", content: "Dehradun's #1 luxury student hostels near UPES. 16+ years of trust. Premium rooms, gourmet meals, 24/7 security." },
+    { name: "twitter:image", content: "https://crystalhostels.in/images/crystal-logo-highres.jpg" },
+
+    // JSON-LD Structured Data — LocalBusiness + Hostel
+    {
+      "script:ld+json": {
+        "@context": "https://schema.org",
+        "@type": ["Hostel", "LocalBusiness"],
+        "name": "Crystal Hostels",
+        "alternateName": "The Crystal Hostels Dehradun",
+        "description": "Dehradun's premier luxury student hostels near UPES campus. 16+ years of excellence in student accommodation with premium rooms, gourmet meals, 24/7 security, Wi-Fi, and AC.",
+        "url": "https://crystalhostels.in",
+        "logo": "https://crystalhostels.in/images/crystal-logo-highres.jpg",
+        "image": "https://crystalhostels.in/images/crystal-logo-highres.jpg",
+        "telephone": ["+919759554445", "+919759554444"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Near UPES Campus, Bidholi & Kandoli",
+          "addressLocality": "Dehradun",
+          "addressRegion": "Uttarakhand",
+          "postalCode": "248007",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.3917,
+          "longitude": 78.0789
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Mr. Inderpal Singh"
+        },
+        "foundingDate": "2009",
+        "sameAs": [
+          "https://www.instagram.com/crystal_hostels/"
+        ],
+        "priceRange": "₹₹₹",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "00:00",
+          "closes": "23:59"
+        },
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Air Conditioning", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "24/7 Security", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "CCTV Surveillance", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Biometric Access", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Gourmet Meals", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Housekeeping", "value": true }
+        ],
+        "areaServed": {
+          "@type": "City",
+          "name": "Dehradun"
+        },
+        "keywords": "hostels in Dehradun, hostel near UPES, student hostel Dehradun, luxury hostel, girls hostel Dehradun, boys hostel Dehradun"
+      }
+    },
   ];
 }
 

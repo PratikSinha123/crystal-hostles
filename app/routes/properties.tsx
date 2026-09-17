@@ -3,8 +3,20 @@ import { properties } from "../data";
 
 export function meta() {
   return [
-    { title: "Our Properties & Hostels | The Crystal Hostels Dehradun" },
-    { name: "description", content: "Explore Crystal Grand, Crystal Elemento, Crystal King, Crystal Queen, and Crystal Castle in Dehradun." },
+    { title: "All Hostels & Properties in Dehradun | Crystal Hostels Near UPES" },
+    { name: "description", content: "Browse all Crystal Hostels properties in Dehradun — Crystal Grand, Crystal Elemento, Crystal King, Crystal Queen & Crystal Castle. Luxury boys & girls hostels near UPES campus in Bidholi & Kandoli." },
+    { name: "keywords", content: "Crystal Grand hostel, Crystal Elemento hostel, Crystal King hostel, Crystal Queen hostel, Crystal Castle hostel, hostels near UPES Dehradun, girls hostel Bidholi, boys hostel Kandoli, student accommodation Dehradun" },
+    { property: "og:type", content: "website" },
+    { property: "og:site_name", content: "Crystal Hostels" },
+    { property: "og:title", content: "All Hostels & Properties in Dehradun | Crystal Hostels" },
+    { property: "og:description", content: "Browse all Crystal Hostels properties — luxury boys & girls hostels near UPES Dehradun." },
+    { property: "og:url", content: "https://crystalhostels.in/properties" },
+    { property: "og:image", content: "https://crystalhostels.in/images/crystal-logo-highres.jpg" },
+    { property: "og:locale", content: "en_IN" },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: "All Hostels & Properties | Crystal Hostels Dehradun" },
+    { name: "twitter:description", content: "Browse all Crystal Hostels properties — luxury boys & girls hostels near UPES Dehradun." },
+    { name: "twitter:image", content: "https://crystalhostels.in/images/crystal-logo-highres.jpg" },
   ];
 }
 

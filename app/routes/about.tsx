@@ -3,8 +3,20 @@ import { leadership, properties } from "../data";
 
 export function meta() {
   return [
-    { title: "About Us | The Crystal Hostels Leadership & Legacy" },
-    { name: "description", content: "Learn about Mr. Inderpal Singh (Founder), Jasleen Singh (Managing Director), and the 16-year legacy of Crystal Hostels in Dehradun." },
+    { title: "About Us | Crystal Hostels Dehradun — 16+ Years of Trust & Leadership" },
+    { name: "description", content: "Meet Mr. Inderpal Singh (Founder) & Jasleen Singh (Managing Director) — the leadership behind Dehradun's most trusted student hostels near UPES. 16+ years of excellence in luxury student living." },
+    { name: "keywords", content: "Crystal Hostels founder, Inderpal Singh, Jasleen Singh, hostel leadership Dehradun, about Crystal Hostels, student hostel Dehradun history" },
+    { property: "og:type", content: "website" },
+    { property: "og:site_name", content: "Crystal Hostels" },
+    { property: "og:title", content: "About Us | Crystal Hostels Dehradun — 16+ Years of Trust" },
+    { property: "og:description", content: "Meet the leadership behind Dehradun's most trusted student hostels near UPES. 16+ years of excellence." },
+    { property: "og:url", content: "https://crystalhostels.in/about" },
+    { property: "og:image", content: "https://crystalhostels.in/images/founder-inderpal-singh.jpg" },
+    { property: "og:locale", content: "en_IN" },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: "About Us | Crystal Hostels Dehradun" },
+    { name: "twitter:description", content: "Meet the leadership behind Dehradun's most trusted student hostels near UPES." },
+    { name: "twitter:image", content: "https://crystalhostels.in/images/founder-inderpal-singh.jpg" },
   ];
 }
 

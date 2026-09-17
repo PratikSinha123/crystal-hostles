@@ -5,9 +5,56 @@ import { properties, leadership } from "../data";
 export function meta({ params }: { params: { slug?: string } }) {
   const property = properties.find(p => p.slug === params.slug);
   if (!property) return [{ title: "Property Not Found | Crystal Hostels" }];
+
+  const title = `${property.name} — ${property.type} in Dehradun | Crystal Hostels Near UPES`;
+  const description = `${property.name} by Crystal Hostels — ${property.description} Located near UPES campus, Dehradun. Admissions open!`;
+  const url = `https://crystalhostels.in/properties/${property.slug}`;
+  const image = `https://crystalhostels.in${property.image}`;
+
   return [
-    { title: `${property.name} | The Crystal Hostels Dehradun` },
-    { name: "description", content: property.description },
+    { title },
+    { name: "description", content: description },
+    { name: "keywords", content: `${property.name}, ${property.type} Dehradun, hostel near UPES, ${property.slug} hostel, student hostel Dehradun, Crystal Hostels ${property.name}` },
+    { property: "og:type", content: "website" },
+    { property: "og:site_name", content: "Crystal Hostels" },
+    { property: "og:title", content: title },
+    { property: "og:description", content: description },
+    { property: "og:url", content: url },
+    { property: "og:image", content: image },
+    { property: "og:locale", content: "en_IN" },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: title },
+    { name: "twitter:description", content: description },
+    { name: "twitter:image", content: image },
+    {
+      "script:ld+json": {
+        "@context": "https://schema.org",
+        "@type": "Hostel",
+        "name": property.name,
+        "description": property.description,
+        "url": url,
+        "image": image,
+        "telephone": ["+919759554445", "+919759554444"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Near UPES Campus, Bidholi & Kandoli",
+          "addressLocality": "Dehradun",
+          "addressRegion": "Uttarakhand",
+          "postalCode": "248007",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.3917,
+          "longitude": 78.0789
+        },
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Crystal Hostels",
+          "url": "https://crystalhostels.in"
+        }
+      }
+    },
   ];
 }
 
