@@ -160,13 +160,13 @@ export default function Home() {
 
   const slideLeft = () => {
     if (sliderRef.current) {
-      sliderRef.current.scrollBy({ left: -350, behavior: "smooth" });
+      sliderRef.current.scrollBy({ left: -350 });
     }
   };
 
   const slideRight = () => {
     if (sliderRef.current) {
-      sliderRef.current.scrollBy({ left: 350, behavior: "smooth" });
+      sliderRef.current.scrollBy({ left: 350 });
     }
   };
 
@@ -610,7 +610,7 @@ export default function Home() {
           {/* Horizontal Slider Scrollable Container */}
           <div 
             ref={sliderRef}
-            className="flex gap-6 overflow-x-auto pb-6 scroll-smooth snap-x snap-mandatory scrollbar-none"
+            className="flex gap-6 overflow-x-auto pb-6 snap-x snap-mandatory scrollbar-none"
             style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           >
             {instagramPosts.map((post) => (

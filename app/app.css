@@ -19,30 +19,7 @@
   --color-taupe: #8b7355;          /* Mid-brown taupe */
 }
 
-html {
-  scroll-behavior: smooth;
-}
 
-/* Lenis Ultra-Smooth Momentum Scrolling */
-html.lenis, html.lenis body {
-  height: auto;
-}
-
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
-}
-
-.lenis.lenis-smooth [data-lenis-prevent] {
-  overscroll-behavior: contain;
-}
-
-.lenis.lenis-stopped {
-  overflow: hidden;
-}
-
-.lenis.lenis-smooth iframe {
-  pointer-events: none;
-}
 
 html, body {
   @apply bg-bg-light text-primary;
